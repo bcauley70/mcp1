@@ -1,0 +1,8 @@
+node_modules
+npm-debug.log
+.git
+.cursor
+*.md
+!skills/**/SKILL.md
+.env
+.env.*

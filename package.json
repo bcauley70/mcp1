@@ -1,0 +1,15 @@
+{
+  "name": "mcp1",
+  "version": "1.0.0",
+  "description": "MCP1 server with a Tell Joke skill",
+  "type": "module",
+  "bin": {
+    "mcp1": "./src/index.mjs"
+  },
+  "scripts": {
+    "start": "node src/index.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

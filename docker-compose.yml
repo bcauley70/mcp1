@@ -1,0 +1,10 @@
+services:
+  mcp1:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      MCP_TRANSPORT: http
+      PORT: 3000
+      HOST: 0.0.0.0
+      # MCP_API_KEY: change-me

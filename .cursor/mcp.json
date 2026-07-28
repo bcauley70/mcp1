@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "MCP1": {
+      "command": "node",
+      "args": [
+        "G:/Shared drives/Planning - Solution Consulting/Adaptive Agentic Architect/Projects/MCP1/src/index.mjs"
+      ],
+      "env": {
+        "MCP_TRANSPORT": "stdio"
+      }
+    }
+  }
+}
