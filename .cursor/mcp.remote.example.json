@@ -1,10 +1,7 @@
 {
   "mcpServers": {
     "MCP1": {
-      "url": "https://your-mcp1-host.example.com/mcp",
-      "headers": {
-        "Authorization": "Bearer ${env:MCP_API_KEY}"
-      }
+      "url": "https://mcp1-moo7.onrender.com/mcp"
     }
   }
 }
